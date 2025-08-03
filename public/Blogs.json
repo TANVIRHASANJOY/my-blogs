@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "The Future of AI",
+    "cover": "https://images.unsplash.com/photo-1581090700227-1c065cd47b1d",
+    "description": "Exploring how artificial intelligence is transforming industries and daily life.",
+    "image": "https://images.unsplash.com/photo-1603791440384-56cd371ee9a7",
+    "authorImage": "https://uifaces.co/our-content/donated/6f6p85he.jpg",
+    "authorName": "John Doe"
+  },
+  {
+    "id": 2,
+    "name": "Mastering React",
+    "cover": "https://images.unsplash.com/photo-1555066931-4365d14bab8c",
+    "description": "A complete guide to becoming a React developer in 2025.",
+    "image": "https://images.unsplash.com/photo-1508780709619-79562169bc64",
+    "authorImage": "https://uifaces.co/our-content/donated/vIqzOHpZ.jpg",
+    "authorName": "Sara Smith"
+  },
+  {
+    "id": 3,
+    "name": "UI Design Trends 2025",
+    "cover": "https://images.unsplash.com/photo-1557683316-973673baf926",
+    "description": "Latest UI/UX design trends and how to apply them effectively.",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "authorImage": "https://uifaces.co/our-content/donated/vUKVZf4p.jpg",
+    "authorName": "Alex Johnson"
+  },
+  {
+    "id": 4,
+    "name": "Getting Started with Node.js",
+    "cover": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+    "description": "Beginner-friendly introduction to Node.js backend development.",
+    "image": "https://images.unsplash.com/photo-1618005198919-d3d4b5a92b63",
+    "authorImage": "https://uifaces.co/our-content/donated/kPZpHZyW.jpg",
+    "authorName": "Linda Ray"
+  },
+  {
+    "id": 5,
+    "name": "CSS Tricks You Should Know",
+    "cover": "https://images.unsplash.com/photo-1605379399642-870262d3d051",
+    "description": "Powerful CSS tips and techniques to enhance your frontend skills.",
+    "image": "https://images.unsplash.com/photo-1612832021025-012e9be85e02",
+    "authorImage": "https://uifaces.co/our-content/donated/Xp0NB-Mv.jpg",
+    "authorName": "Mike Allen"
+  },
+  {
+    "id": 6,
+    "name": "Building Scalable Web Apps",
+    "cover": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+    "description": "Best practices and tools for scaling modern web applications.",
+    "image": "https://images.unsplash.com/photo-1547658719-da2b51169166",
+    "authorImage": "https://uifaces.co/our-content/donated/1H_7AxP0.jpg",
+    "authorName": "Katy Chen"
+  },
+  {
+    "id": 7,
+    "name": "Introduction to TypeScript",
+    "cover": "https://images.unsplash.com/photo-1613145993481-e93ebc28a732",
+    "description": "Learn the basics of TypeScript and why it's better than plain JS.",
+    "image": "https://images.unsplash.com/photo-1587620962725-abab7fe55159",
+    "authorImage": "https://uifaces.co/our-content/donated/fN3T0rME.jpg",
+    "authorName": "Ben Carter"
+  },
+  {
+    "id": 8,
+    "name": "Productivity for Developers",
+    "cover": "https://images.unsplash.com/photo-1527689368864-3a821dbccc34",
+    "description": "Tips and tools to stay productive and focused as a developer.",
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+    "authorImage": "https://uifaces.co/our-content/donated/0yg5Y6GV.jpg",
+    "authorName": "Emma Green"
+  },
+  {
+    "id": 9,
+    "name": "What’s New in JavaScript 2025",
+    "cover": "https://images.unsplash.com/photo-1590608897129-79da63d8d0e4",
+    "description": "Explore the newest features in the latest ECMAScript version.",
+    "image": "https://images.unsplash.com/photo-1537432376769-00a2b6feeb58",
+    "authorImage": "https://uifaces.co/our-content/donated/bUkmHPKs.jpg",
+    "authorName": "Tom Baker"
+  },
+  {
+    "id": 10,
+    "name": "Beginner's Guide to Git & GitHub",
+    "cover": "https://images.unsplash.com/photo-1573497491208-6b1acb260507",
+    "description": "Step-by-step guide to using Git and GitHub for version control.",
+    "image": "https://images.unsplash.com/photo-1581091870627-1a7f8e8c3ec8",
+    "authorImage": "https://uifaces.co/our-content/donated/7G75G3J-.jpg",
+    "authorName": "Lisa Wong"
+  }
+]
